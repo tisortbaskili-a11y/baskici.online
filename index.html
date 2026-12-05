@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717"><meta name="description" content="Baskılı Tshirt Ankara — kaliteli baskılı tekstil, tişört tasarım stüdyosu ve toptan ürün kataloğu.">
+  <title>Baskılı Tshirt | Kendi Tasarımını Oluştur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Baskılı Tshirt ana sayfa"><img src="assets/logo.png" alt="Baskılı Tshirt Since 2007"></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Menüyü aç">☰</button>
+    <nav id="mainNav"><a class="active" href="#home">Ana Sayfa</a><a href="#studio">Tasarım Stüdyosu</a><a href="#catalog">Ürün Kataloğu <span>⌄</span></a><a href="#about">Hakkımızda</a><a href="#contact">İletişim</a></nav>
+    <div class="header-contacts"><a href="https://wa.me/905010215332" target="_blank" rel="noopener"><span class="wa">◉</span> 0501 021 53 32</a><a href="https://wa.me/905522665545" target="_blank" rel="noopener"><span class="wa">◉</span> 0552 266 55 45</a></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> BASKILI TSHIRT • 2007’DEN BERİ</div>
+        <h1>KENDİ<br>TİŞÖRTÜNÜ<br><em>TASARLA</em></h1>
+        <p>Logonu, yazını veya tasarımını yükle. Kaliteli kumaş ve güçlü baskıyla kendi ürününü kolayca oluştur.</p>
+        <a class="primary-btn" href="#studio"><span class="shirt-icon">♧</span> Tasarım Stüdyosuna Git <b>↗</b></a>
+        <div class="hero-trust"><span>✦ Yüksek kalite baskı</span><i></i><span>◈ Dayanıklı kumaş</span><i></i><span>⌁ Hızlı üretim</span></div>
+      </div>
+      <div class="hero-product">
+        <div class="hero-shirt-wrap"><div id="hero3d" class="hero3d"></div><div class="fabric-callout"><span class="fabric-circle">✧</span><div><b>%100 PAMUK</b><small>Yumuşak ve nefes alan doku</small></div></div></div>
+        <div class="hero-side-products"><div class="beanie-pair"><div class="beanie black"></div><div class="beanie charcoal"></div></div><div class="beanie-caption"><b>POLAR BERE</b><small>Sıcak • Yumuşak • Konforlu</small></div></div>
+      </div>
+      <div class="hero-bottom"><div><b>01</b><span>Özel tasarım</span></div><div><b>02</b><span>Kaliteli kumaş</span></div><div><b>03</b><span>Güvenli teslimat</span></div></div>
+    </section>
+
+    <section class="category-strip" aria-label="Ürün kategorileri">
+      <button class="category-card" data-product="tee"><div class="mini-tee white"></div><span>Sıfır Yaka<br>Tişört</span><b>↗</b></button>
+      <button class="category-card" data-product="polo"><div class="mini-tee polo"></div><span>Polo Yaka<br>Tişört</span><b>↗</b></button>
+      <button class="category-card" data-product="polar"><div class="mini-jacket"></div><span>Softshell<br>Polar</span><b>↗</b></button>
+      <button class="category-card" data-product="vest"><div class="mini-vest"></div><span>İkaz<br>Yeleği</span><b>↗</b></button>
+      <button class="category-card" data-product="beanie"><div class="mini-beanie"></div><span>Polar<br>Bere</span><b>↗</b></button>
+      <button class="category-card" data-product="cap"><div class="mini-cap"></div><span>Şapka</span><b>↗</b></button>
+    </section>
+
+    <section class="section studio-section" id="studio">
+      <div class="section-heading"><div><div class="eyebrow">KENDİ ÜRÜNÜNÜ OLUŞTUR</div><h2>Tasarım <em>Stüdyosu</em></h2><p>Ürünün rengini seç, logonu veya yazını ekle ve baskı konumunu kendin belirle.</p></div><div class="live-tag"><span></span> CANLI 3D ÖNİZLEME</div></div>
+      <div class="studio-shell">
+        <div class="studio-view-column">
+          <div class="studio-toolbar"><div class="view-tabs"><button class="selected" data-view="front">Ön yüz</button><button data-view="back">Arka yüz</button><button data-view="side">Yan</button></div><button class="rotate-hint" id="resetView">⟳ 360° Görünüm</button></div>
+          <div class="studio-stage"><div id="studio3d" class="studio3d"></div><div class="stage-hint">Ürünü sürükleyerek döndür • Tasarımı taşımak için üzerine dokun</div></div>
+          <div class="color-picker"><div class="color-title"><b>Tişört rengini seç</b><span id="colorName">Beyaz</span></div><div class="swatches" id="swatches"></div><small>Sıfır yaka tişört • 9 katalog rengi</small></div>
+        </div>
+        <aside class="editor-panel">
+          <div class="editor-title"><div><span class="step">01</span><b>Tasarımını ekle</b></div><span class="subtle">PNG / JPG / SVG</span></div>
+          <label class="upload-zone" for="designUpload"><span class="upload-plus">＋</span><b>Logo veya görsel yükle</b><small>Dosyanı seçerek tişört üzerine ekle</small><input type="file" id="designUpload" accept="image/png,image/jpeg,image/webp,image/svg+xml"></label>
+          <div class="editor-divider"></div>
+          <div class="editor-title"><div><span class="step">02</span><b>Yazı ekle</b></div></div>
+          <input id="textInput" class="field" type="text" placeholder="Yazını buraya gir..." maxlength="40">
+          <div class="field-row"><select id="fontFamily" class="field"><option value="Arial">Arial</option><option value="Georgia">Georgia</option><option value="Impact">Impact</option><option value="Trebuchet MS">Trebuchet</option><option value="Courier New">Courier</option></select><input id="fontSize" class="field" type="number" min="12" max="160" value="44" aria-label="Yazı boyutu"></div>
+          <div class="field-row"><label class="field-label">Yazı rengi <input id="textColor" type="color" value="#171717"></label><label class="toggle-field"><input id="boldText" type="checkbox" checked> Kalın</label><button class="small-action" id="addText">+ Yazı ekle</button></div>
+          <div class="editor-divider"></div>
+          <div class="editor-title"><div><span class="step">03</span><b>Seçili öğe</b></div><span class="subtle">Sürükleyerek taşı</span></div>
+          <div class="selected-tools"><button id="smaller">−</button><span>Boyut</span><button id="larger">＋</button><button id="rotateDesign">⟳ Döndür</button><button id="deleteDesign" class="delete-btn">Sil</button></div>
+          <div class="editor-note">Tasarım öğesini tişört üzerinde istediğin noktaya sürükleyebilirsin. Ön ve arka yüz tasarımları ayrı saklanır.</div>
+          <div class="price-preview"><span>Önizleme fiyatı</span><b id="priceValue">150 ₺ <small>/ adet</small></b><small>A4 baskıya kadar başlangıç fiyatı</small></div>
+          <button class="order-design" id="orderDesign"><span>WhatsApp’tan Tasarımı Gönder</span><b>↗</b></button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="section-heading"><div><div class="eyebrow">ÜRÜN KOLEKSİYONU</div><h2>Ürün <em>Kataloğu</em></h2><p>Ürünleri incele, renk seçeneklerini keşfet ve WhatsApp üzerinden sipariş ver.</p></div><div class="catalog-note">ÜRÜNLERİ KEŞFET <span>↓</span></div></div>
+      <div class="catalog-grid">
+        <article class="product-card" data-product="tee"><div class="product-visual tee-visual"><div class="tee-render"><span></span></div><label>9 RENK</label></div><div class="product-info"><div><h3>Sıfır Yaka Tişört</h3><p>%100 pamuk • Günlük konfor</p></div><button class="product-open" data-product="tee" aria-label="Sıfır yaka tişört kataloğunu aç">↗</button></div><div class="product-meta"><span>En az 10 adet</span><span>150 ₺’den başlayan</span></div><button class="catalog-order" data-order="Sıfır Yaka Tişört"><span class="wa">◉</span> WhatsApp’tan Sipariş Ver <b>↗</b></button></article>
+        <article class="product-card" data-product="polo"><div class="product-visual polo-visual"><div class="polo-render"></div><label>TOPLU SİPARİŞ</label></div><div class="product-info"><div><h3>Polo Yaka Tişört</h3><p>Şık yaka • Kurumsal kullanım</p></div><button class="product-open" data-product="polo">↗</button></div><div class="product-meta"><span>Kurumsal giyim</span><span>Teklif al</span></div><button class="catalog-order" data-order="Polo Yaka Tişört"><span class="wa">◉</span> WhatsApp’tan Sipariş Ver <b>↗</b></button></article>
+        <article class="product-card" data-product="polar"><div class="product-visual photo-visual"><img src="assets/polar-softshell.png" alt="Polar ve softshell ceket ürün kataloğu"><label>POLAR KOLEKSİYONU</label></div><div class="product-info"><div><h3>Polar & Softshell</h3><p>Sıcak tutan • Dayanıklı kumaş</p></div><button class="product-open" data-product="polar">↗</button></div><div class="product-meta"><span>Farklı renk seçenekleri</span><span>Teklif al</span></div><button class="catalog-order" data-order="Polar ve Softshell"><span class="wa">◉</span> WhatsApp’tan Sipariş Ver <b>↗</b></button></article>
+        <article class="product-card" data-product="vest"><div class="product-visual photo-visual"><img src="assets/softshell-yelek.png" alt="Softshell yelek ürün kataloğu"><label>İŞ GÜVENLİĞİ</label></div><div class="product-info"><div><h3>İkaz & Softshell Yelek</h3><p>Reflektif detay • Fonksiyonel</p></div><button class="product-open" data-product="vest">↗</button></div><div class="product-meta"><span>Kurumsal sipariş</span><span>Teklif al</span></div><button class="catalog-order" data-order="İkaz ve Softshell Yelek"><span class="wa">◉</span> WhatsApp’tan Sipariş Ver <b>↗</b></button></article>
+        <article class="product-card" data-product="beanie"><div class="product-visual photo-visual"><img src="assets/polar-bere.png" alt="Polar bere ürün kataloğu"><label>3 RENK SEÇENEĞİ</label></div><div class="product-info"><div><h3>Polar Bere</h3><p>Yumuşak polar • Nakış ve baskı</p></div><button class="product-open" data-product="beanie">↗</button></div><div class="product-meta"><span>En az 100 adet</span><span>Teklif al</span></div><button class="catalog-order" data-order="Polar Bere"><span class="wa">◉</span> WhatsApp’tan Sipariş Ver <b>↗</b></button></article>
+        <article class="product-card" data-product="cap"><div class="product-visual cap-visual"><div class="cap-render"></div><label>15 RENK SEÇENEĞİ</label></div><div class="product-info"><div><h3>Baskılı Şapka</h3><p>Özel baskı • Kurumsal tasarım</p></div><button class="product-open" data-product="cap">↗</button></div><div class="product-meta"><span>Toplu sipariş</span><span>Teklif al</span></div><button class="catalog-order" data-order="Baskılı Şapka"><span class="wa">◉</span> WhatsApp’tan Sipariş Ver <b>↗</b></button></article>
+      </div>
+    </section>
+
+    <section class="about-band" id="about"><div class="about-mark">2007</div><div><div class="eyebrow">BASKILI TSHIRT ANKARA</div><h2>Fikrini ürüne dönüştür.</h2><p>Toplu tekstil siparişlerinde kaliteli kumaş, canlı baskı ve özenli üretim anlayışıyla yanındayız.</p></div><a href="https://wa.me/905010215332" class="outline-btn" target="_blank" rel="noopener">Bizimle iletişime geç <b>↗</b></a></section>
+  </main>
+
+  <footer id="contact"><div class="footer-top"><img src="assets/logo.png" alt="Baskılı Tshirt logo"><p>Kurumsal tekstil ve özel baskı çözümleri.</p></div><div class="footer-columns"><div><h4>İLETİŞİM</h4><a href="https://wa.me/905010215332">0501 021 53 32</a><a href="https://wa.me/905522665545">0552 266 55 45</a><a href="https://instagram.com/baskici06" target="_blank" rel="noopener">@baskici06</a></div><div><h4>ADRES</h4><p>Zübeyde Hanım, Kazım Karabekir Cd.,<br>06070 Altındağ / Ankara</p><a class="map-link" href="https://maps.app.goo.gl/hc2qJz2JVY9k9vz46" target="_blank" rel="noopener">Google Maps’te konumumuzu gör ↗</a></div><div><h4>ÇALIŞMA</h4><p>7/24 WhatsApp iletişimi</p><p>Toplu sipariş ve özel tasarım</p></div></div><div class="footer-bottom"><span>© 2026 Baskılı Tshirt. Tüm hakları saklıdır.</span><span>Since 2007 • Ankara</span></div></footer>
+
+  <div class="catalog-modal" id="catalogModal" aria-hidden="true"><div class="modal-backdrop" data-close="true"></div><div class="modal-card"><button class="modal-close" id="modalClose">×</button><div class="modal-image-wrap"><button class="modal-arrow prev" id="slidePrev">‹</button><img id="modalImage" src="" alt="Ürün katalog görseli"><button class="modal-arrow next" id="slideNext">›</button></div><div class="modal-content"><div><div class="eyebrow">ÜRÜN KATALOĞU</div><h3 id="modalTitle">Ürün</h3><p id="modalDesc">Ürün detayları</p><div id="modalColors" class="modal-colors"></div></div><button class="modal-order" id="modalOrder"><span class="wa">◉</span> Sipariş Ver <b>↗</b></button></div><div class="slide-dots" id="slideDots"></div></div></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
